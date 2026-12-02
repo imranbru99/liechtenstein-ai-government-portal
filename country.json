@@ -1,0 +1,385 @@
+{
+  "name": "Liechtenstein",
+  "slug": "liechtenstein",
+  "iso2": "LI",
+  "accent": "#002B7F",
+  "capital": "Vaduz",
+  "officialName": "Principality of Liechtenstein",
+  "tagline": "Vaduz government councillors for finance, society, and schools",
+  "population": "≈40,000",
+  "departmentsOnline": 6,
+  "languages": [
+    "German"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Health insurance and AHV steps written for the Society portfolio, not a fictional health ministry",
+    "School questions pointed at Daniel Oehry's Education portfolio",
+    "Oberland and Unterland routing across the eleven municipalities"
+  ],
+  "priorityServices": [
+    "society",
+    "infrastructure-education",
+    "finance",
+    "foreign-environment-culture",
+    "interior-economy-sport",
+    "justice"
+  ],
+  "nationalFocus": "Sending health-insurance, AHV, and school questions to the Haas cabinet portfolio that actually holds them.",
+  "geo": {
+    "levels": [
+      "Region",
+      "Municipality",
+      "Village"
+    ],
+    "regions": [
+      {
+        "name": "Oberland",
+        "districts": [
+          {
+            "name": "Vaduz",
+            "areas": [
+              "Vaduz",
+              "Ebenholz",
+              "Mühleholz"
+            ]
+          },
+          {
+            "name": "Schaan",
+            "areas": [
+              "Schaan",
+              "Dux",
+              "Mühleholz border"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Unterland",
+        "districts": [
+          {
+            "name": "Eschen",
+            "areas": [
+              "Eschen",
+              "Nendeln",
+              "Brühl"
+            ]
+          },
+          {
+            "name": "Mauren",
+            "areas": [
+              "Mauren",
+              "Schaanwald",
+              "Binza"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Constitutional hereditary principality. The Prince is head of state, the Hereditary Prince regent exercises many powers, and a five-member collegial government is the cabinet.",
+  "executive": "Prince Hans-Adam II is head of state and Hereditary Prince Alois is regent. Prime Minister Brigitte Haas has led the five-member government since 10 April 2025, with Deputy Prime Minister Sabine Monauni. Verified 2 December 2026 from the Haas cabinet list.",
+  "repoDescription": "Liechtenstein citizen desk for Prime Minister Brigitte Haas's five-member government, the Society portfolio, and the Education portfolio in Vaduz.",
+  "sources": [
+    "https://www.regierung.li/",
+    "https://en.wikipedia.org/wiki/Brigitte_Haas_cabinet"
+  ],
+  "ministries": [
+    {
+      "slug": "society",
+      "name": "Ministry of Society",
+      "icon": "Stethoscope",
+      "description": "Emanuel Schädler holds the Society portfolio, which covers health insurance, the Office of Public Health, and the social-insurance funds.",
+      "services": [
+        {
+          "name": "Health insurance registration",
+          "description": "A resident registers with a recognized health-insurance fund under the Society portfolio Residents of Liechtenstein file this with Ministry of Society."
+        },
+        {
+          "name": "AHV pension file",
+          "description": "An insured person opens or checks an AHV old-age pension file Residents of Liechtenstein file this with Ministry of Society."
+        },
+        {
+          "name": "Family allowance claim",
+          "description": "A parent claims a family allowance from the FAK fund Residents of Liechtenstein file this with Ministry of Society."
+        }
+      ],
+      "commonIssues": [
+        "In Liechtenstein, which counter accepts Health insurance registration when the applicant lives outside the main city",
+        "A AHV pension file file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Family allowance claim after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Health insurance registration packet, matching the civil identity record.",
+        "Scan AHV pension file supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Health insurance registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident registers with a recognized health-insurance fund under the Society portfolio Residents of Liechtenstein file this with Ministry of Society."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Health insurance registration form must match the identity document Liechtenstein already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Health insurance registration at Ministry of Society and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "infrastructure-education",
+      "name": "Ministry of Infrastructure and Education",
+      "icon": "GraduationCap",
+      "description": "Daniel Oehry holds Infrastructure and Education. Schools, apprenticeships, and public buildings sit in that portfolio.",
+      "services": [
+        {
+          "name": "School place",
+          "description": "Parents seek a place in a public school Residents of Liechtenstein file this with Ministry of Infrastructure and Education."
+        },
+        {
+          "name": "Apprenticeship contract filing",
+          "description": "An apprentice files the training contract the education office records Residents of Liechtenstein file this with Ministry of Infrastructure and Education."
+        },
+        {
+          "name": "School building repair",
+          "description": "A municipality reports a school-building repair to the infrastructure side Residents of Liechtenstein file this with Ministry of Infrastructure and Education."
+        }
+      ],
+      "commonIssues": [
+        "In Liechtenstein, which counter accepts School place when the applicant lives outside the main city",
+        "A Apprenticeship contract filing file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on School building repair after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the School place packet, matching the civil identity record.",
+        "Scan Apprenticeship contract filing supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "School place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public school Residents of Liechtenstein file this with Ministry of Infrastructure and Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the School place form must match the identity document Liechtenstein already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge School place at Ministry of Infrastructure and Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "Prime Minister Brigitte Haas holds Finance, which covers the tax administration and the budget.",
+      "services": [
+        {
+          "name": "Tax return",
+          "description": "A resident files the annual tax return with the tax administration Residents of Liechtenstein file this with Ministry of Finance."
+        },
+        {
+          "name": "Tax assessment query",
+          "description": "A taxpayer asks about an assessment Residents of Liechtenstein file this with Ministry of Finance."
+        },
+        {
+          "name": "Company tax file",
+          "description": "A company opens or updates its tax file Residents of Liechtenstein file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Liechtenstein, which counter accepts Tax return when the applicant lives outside the main city",
+        "A Tax assessment query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Company tax file after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Tax return packet, matching the civil identity record.",
+        "Scan Tax assessment query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Tax return",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident files the annual tax return with the tax administration Residents of Liechtenstein file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Tax return form must match the identity document Liechtenstein already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Tax return at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign-environment-culture",
+      "name": "Ministry of Foreign Affairs, Environment and Culture",
+      "icon": "Globe",
+      "description": "Deputy Prime Minister Sabine Monauni holds foreign affairs, environment, and culture.",
+      "services": [
+        {
+          "name": "Passport application",
+          "description": "Citizens apply for a passport through the foreign-affairs channel Residents of Liechtenstein file this with Ministry of Foreign Affairs, Environment and Culture."
+        },
+        {
+          "name": "Environment permit",
+          "description": "A project asks whether an environment permit is required Residents of Liechtenstein file this with Ministry of Foreign Affairs, Environment and Culture."
+        },
+        {
+          "name": "Culture grant",
+          "description": "An association asks about a culture grant Residents of Liechtenstein file this with Ministry of Foreign Affairs, Environment and Culture."
+        }
+      ],
+      "commonIssues": [
+        "In Liechtenstein, which counter accepts Passport application when the applicant lives outside the main city",
+        "A Environment permit file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Culture grant after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Passport application packet, matching the civil identity record.",
+        "Scan Environment permit supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Passport application",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Citizens apply for a passport through the foreign-affairs channel Residents of Liechtenstein file this with Ministry of Foreign Affairs, Environment and Culture."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Passport application form must match the identity document Liechtenstein already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Passport application at Ministry of Foreign Affairs, Environment and Culture and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior-economy-sport",
+      "name": "Ministry of Interior, Economy and Sport",
+      "icon": "Briefcase",
+      "description": "Hubert Büchel holds Interior, Economy, and Sport, including residence and commercial registration.",
+      "services": [
+        {
+          "name": "Residence permit file",
+          "description": "A foreign resident files a residence application Residents of Liechtenstein file this with Ministry of Interior, Economy and Sport."
+        },
+        {
+          "name": "Commercial register filing",
+          "description": "A company files at the commercial register Residents of Liechtenstein file this with Ministry of Interior, Economy and Sport."
+        },
+        {
+          "name": "Sport-club recognition",
+          "description": "A club asks how official recognition works Residents of Liechtenstein file this with Ministry of Interior, Economy and Sport."
+        }
+      ],
+      "commonIssues": [
+        "In Liechtenstein, which counter accepts Residence permit file when the applicant lives outside the main city",
+        "A Commercial register filing file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Sport-club recognition after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Residence permit file packet, matching the civil identity record.",
+        "Scan Commercial register filing supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Residence permit file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A foreign resident files a residence application Residents of Liechtenstein file this with Ministry of Interior, Economy and Sport."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Residence permit file form must match the identity document Liechtenstein already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Residence permit file at Ministry of Interior, Economy and Sport and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice",
+      "icon": "Scale",
+      "description": "Emanuel Schädler also holds Justice, covering legislation and the relationship with the courts.",
+      "services": [
+        {
+          "name": "Legal aid query",
+          "description": "A person asks whether legal aid is available Residents of Liechtenstein file this with Ministry of Justice."
+        },
+        {
+          "name": "Legislative consultation",
+          "description": "A resident reads an open consultation before a bill Residents of Liechtenstein file this with Ministry of Justice."
+        },
+        {
+          "name": "Criminal record extract pointer",
+          "description": "An applicant is pointed to the office that issues a criminal-record extract Residents of Liechtenstein file this with Ministry of Justice."
+        }
+      ],
+      "commonIssues": [
+        "In Liechtenstein, which counter accepts Legal aid query when the applicant lives outside the main city",
+        "A Legislative consultation file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Criminal record extract pointer after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Legal aid query packet, matching the civil identity record.",
+        "Scan Legislative consultation supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Legal aid query",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person asks whether legal aid is available Residents of Liechtenstein file this with Ministry of Justice."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Legal aid query form must match the identity document Liechtenstein already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Legal aid query at Ministry of Justice and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
